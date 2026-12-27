@@ -1,0 +1,3 @@
+public/exports/** linguist-generated=true
+
+public/exports/*.json -text
